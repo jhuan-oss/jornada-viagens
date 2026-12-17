@@ -10,7 +10,7 @@
 
   --brackground-primary-color: #ffffff;
   --brackground-secondary-color: #f5f5f5;
-  --brackground-tertiary-color: #0000;
+  --brackground-tertiary-color: #000000;
 
   --text-primary-color: #222222;
   --text-secondary-color: #ffffff;
@@ -26,3 +26,11 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+header{
+  width: 100%;
+  background-color: var(--brackground-tertiary-color);
+  color:var(--text-secondary-color);
+  
+}
+
