@@ -1,0 +1,52 @@
+.card {
+  color: var(--text-secondary-color);
+  width: 312px;
+  height: 288px;
+  padding: 24px 16px;
+  box-sizing: border-box;
+  border-radius: 16px;
+  text-align: center;
+  background-color: black;
+}
+
+.card header {
+  display: block;
+  position: static;
+  padding: 0;
+  margin-bottom: 24px;
+}
+
+.card header P{
+    font-weight: var(--text-weight);
+    font-size: 20px;
+}
+
+.card header h3{
+    font-size: 40px;
+    font-weight: var(--titles-weight);
+    margin: 8PX 0 0;
+}
+
+.card header span{
+    font-size: 32PX;
+    margin-top: 24PX;
+   display: inline-block;
+}
+
+
+@media  screen and (min-width: 1024px) {
+    .card{
+    
+    width: 588px;
+    height: 308px;
+}
+
+.card header h3{
+    font-size: 48px;
+}
+
+.card header span{
+    font-size: 40PX;
+    
+}
+}
