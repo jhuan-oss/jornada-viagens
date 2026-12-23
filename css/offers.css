@@ -6,7 +6,6 @@
   box-sizing: border-box;
   border-radius: 16px;
   text-align: center;
-  background-color: black;
 }
 
 .card header {
@@ -14,6 +13,7 @@
   position: static;
   padding: 0;
   margin-bottom: 24px;
+  background-color: transparent;
 }
 
 .card header P{
@@ -33,6 +33,25 @@
    display: inline-block;
 }
 
+.card.Japao{
+    background: url(../img/bg-japao.jpg) no-repeat;
+    background-size: cover;
+}
+
+.card.San-Andreas{
+    background: url(../img/bg-san-andreas.jpg) no-repeat;
+    background-size: cover;
+}
+
+.card.Paraiba{
+    background: url(../img/bg-paraiba.jpg) no-repeat;
+    background-size: cover;
+}
+
+.card.Manaus{
+    background: url(../img/bg-manaus.jpg) no-repeat;
+    background-size: cover;
+}
 
 @media  screen and (min-width: 1024px) {
     .card{
