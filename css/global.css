@@ -35,7 +35,7 @@ body{
 .section-title h2{
   font-size: 28px;
   font-weight: var(--titles-weight);
-  margin: 0;
+  margin:88px 24px 24px ;
   text-align: center;
 }
 
@@ -60,17 +60,36 @@ body{
   line-height: 64px;
 }
 
+
+
+
 @media  screen and (min-width: 768px) {
   .section-title h2{
     font-size: 32px;
 
 }
-  
+
+.section-busca{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
 }
 
 @media  screen and (min-width: 1024px) {
   .button:hover{
     background-color: var(--primary-color);
   }
-  
+ 
+    .busca{
+    width: 342px;
+  }
 }
+@media  screen and (min-width: 1124px) {
+   .busca{
+    width: 312px;
+  }
+}
+
+
