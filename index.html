@@ -4,62 +4,154 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon" />
     <title>jornada responsiva</title>
   </head>
   <body>
     <header>
       <a class="logo" href="index.html" title="voltar para a página inicial">
-        <img 
+        <img
           class="img-mobile"
           src="img/Logo-provisória-branca 1.png"
           alt="imagem de uma bussula "
         />
-        <img class="img-desktop"  src="img/Logo-provisória-branca_descktop.png" alt="imagem de uma bussula">
+        <img
+          class="img-desktop"
+          src="img/Logo-provisória-branca_descktop.png"
+          alt="imagem de uma bussula"
+        />
       </a>
-        <div class="navigation-menu">
-          <label for="menu"><img src="img/menu.png" alt="icone para abrir o menu" />
-          </label>
-          <input type="checkbox" id="menu" hidden>
-        
-        
-          <nav>
-            <ul class="list-links">
-              <li>
-                <a href="blog.html" target="_blank" title="acessar o Blog"
-                  >Blog</a>
-              </li>
-              <li>
-                <a
-                  href="pacote_de_viajem.html"
-                  target="_blank"
-                  title="acessar pacotes de viajens"
-                  >Pacotes de viagem</a>
-              </li>
-              <li>
-                <a
-                  href="contato.html"
-                  target="_blank"
-                  title="acessar pagina de contato"
-                  >Contato</a>
-              </li>
-            </ul>
-          </nav>
+      <div class="navigation-menu">
+        <label for="menu"
+          ><img src="img/menu.png" alt="icone para abrir o menu" />
+        </label>
+        <input type="checkbox" id="menu" hidden />
+
+        <nav>
+          <ul class="list-links">
+            <li>
+              <a href="blog.html" target="_blank" title="acessar o Blog"
+                >Blog</a
+              >
+            </li>
+            <li>
+              <a
+                href="pacote_de_viajem.html"
+                target="_blank"
+                title="acessar pacotes de viajens"
+                >Pacotes de viagem</a
+              >
+            </li>
+            <li>
+              <a
+                href="contato.html"
+                target="_blank"
+                title="acessar pagina de contato"
+                >Contato</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <section class="hero">
+      <div class="hero-img"></div>
+      <h2>
+        Somos uma agência apaixonada por criar viagens inesquecíveis. Do destino
+        à seleção das atividades, cuidamos de todos os detalhes para que você
+        aproveite ao máximo cada momento da sua jornada!
+      </h2>
+    </section>
+    <section class="offers">
+      <div class="section-title">
+        <h2>Ofertas da Semana</h2>
+        <hr />
+      </div>
+      <div class="offers-cards">
+      <article class="card Japao">
+        <header>
+          <p>HOTEL+AÉREO</p>
+
+          <h3>Japão <br /><span>R$: 4000</span></h3>
+
+        </header>
+        <footer>
+          <a href="#" class="button">Ver detalhes</a>
+        </footer>
+      </article>
+      <article class="card  San-Andreas">
+        <header>
+          <p>HOTEL+AÉREO</p>
+
+          <h3>San Andreas<br /><span>R$: 3000</span></h3>
+
+        </header>
+        <footer>
+          <a href="#" class="button">Ver detalhes</a>
+        </footer>
+      </article>
+      <article class="card Paraiba">
+        <header>
+          <p>HOTEL+AÉREO</p>
+
+          <h3>Paraíba <br /><span>R$: 1200</span></h3>
+
+        </header>
+        <footer>
+          <a href="#" class="button">Ver detalhes</a>
+        </footer>
+      </article>
+      <article class="card Manaus">
+        <header>
+          <p>HOTEL+AÉREO</p>
+
+          <h3>Manaus <br /><span>R$: 1600</span></h3>
+
+        </header>
+        <footer>
+          <a href="#" class="button">Ver detalhes</a>
+        </footer>
         </div>
-      </header>
-      <section class="hero">
-        <div class="hero-img"></div>
-        <h2>Somos uma agência apaixonada por criar viagens inesquecíveis. Do destino à seleção das atividades, cuidamos de todos os detalhes para que você aproveite ao máximo cada momento da sua jornada!</h2>
-      </section>
-      <section class="offers">
+      </article>
+    </section>
+      <section class="categories">
         <div class="section-title">
-          <h2>Ofertas da Semana</h2>
-          <hr>
+          <h2>Busque por Categoria</h2>
+          <hr/>
         </div>
-        <div class="card">
-          
-        </div>
+        <section class="section-busca">
+          <div class="busca">
+          <a href="#">
+            <img src="img/icone-pacote-nacional.png" alt="icone de uma pessoa com uma mochila de viagem">
+          </a>
+          <h3>Pacotes Nacionais</h3>
+          </div>
+           <div class="busca">
+          <a href="#">
+            <img src="img/ícone-pacotes-interacionais.png" alt="icone de um aviao virado para cima">
+          </a>
+          <h3>Pacotes Internacionais</h3>
+          </div>
+          <div class="busca">
+          <a href="#">
+            <img src="img/ícone-transfer.png" alt="ícone de uma mini van">
+          </a>
+          <h3>Transfer</h3>
+          </div>
+          <div class="busca">
+          <a href="#">
+            <img src="img/ícone-seguro-viagem.png" alt="icone de um planeta com um cadeado">
+          </a>
+          <h3>Seguro Viagem</h3>
+          </div>
+        </section>
+
       </section>
+       <section class="busca-title">
+        <div class="section-title">
+          <h2>Busque por Categoria</h2>
+          <hr/>
+        </div>
 
   </body>
 </html>
